@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Deji 👋
+# Hi, Dejito here 👋
 
 **Mobile Engineer — Android · iOS · Cross-Platform**
 
