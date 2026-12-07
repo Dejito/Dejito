@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Oladeji Muhammed 👋
+# Hi, I'm Deji 👋
 
 **Mobile Engineer — Android · iOS · Cross-Platform**
 
