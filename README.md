@@ -22,7 +22,7 @@ I enjoy working across the full mobile stack and have contributed to products in
 
 ## What I Work With
 
-**Mobile:** Kotlin · Swift · Dart · Java · Jetpack Compose · SwiftUI · Flutter · Kotlin Multiplatform
+**Mobile:** Kotlin · Swift · Dart · XML · Jetpack Compose · SwiftUI · Flutter · Kotlin Multiplatform
 
 **Architecture & Engineering:** Clean Architecture · Offline-first systems · State management · REST & WebSocket integrations · Firebase · Secure API communication
 
@@ -30,12 +30,6 @@ I enjoy working across the full mobile stack and have contributed to products in
 
 **Backend & Tools:** Node.js · Express · Git · GitHub Actions · Android Studio · Xcode · Postman
 
-## How I Approach Mobile Development
-
-- **Start with the product:** Choose practical solutions that improve the experience and support the team maintaining the code.
-- **Build for real-world conditions:** Prioritize resilience, offline behavior, performance, accessibility, and predictable state.
-- **Keep architecture purposeful:** Separate concerns clearly without introducing unnecessary complexity.
-- **Treat quality as part of delivery:** Use testing, monitoring, crash analysis, security checks, and thoughtful reviews throughout development.
 
 ## I’m Interested In
 
